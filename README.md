@@ -56,16 +56,17 @@
 ### `$ ./analyze --user stupienius`
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=stupienius&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5ff&icon_color=7f00ff&text_color=c9d1d9&include_all_commits=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=stupienius&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5ff&text_color=c9d1d9" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=stupienius&theme=tokyonight" width="100%" />
+</p>
+
+<p align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=stupienius&theme=tokyonight" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=stupienius&theme=tokyonight" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=stupienius&theme=tokyonight" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=stupienius&theme=tokyonight&hide_border=true&background=0d1117&ring=00f5ff&fire=7f00ff&currStreakLabel=00f5ff&sideLabels=c9d1d9&dates=8b949e" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=stupienius&bg_color=0d1117&color=00f5ff&line=7f00ff&point=ffffff&area=true&area_color=00f5ff&hide_border=true&custom_title=%3E%20contribution.log" width="100%" />
 </p>
 
 ---
@@ -73,7 +74,7 @@
 ### `$ ./trophies --list`
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=stupienius&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" />
+  <img src="https://github-trophies.vercel.app/?username=stupienius&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" />
 </p>
 
 ---
