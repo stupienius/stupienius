@@ -39,18 +39,6 @@
   <img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,js,vue,vite,git,github,linux,vscode&perline=12&theme=dark" alt="tech stack" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=00f5ff" />
-  <img src="https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=00f5ff" />
-  <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=00f5ff" />
-  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=00f5ff" />
-  <img src="https://img.shields.io/badge/Vue.js-0d1117?style=for-the-badge&logo=vuedotjs&logoColor=00f5ff" />
-  <img src="https://img.shields.io/badge/Vite-0d1117?style=for-the-badge&logo=vite&logoColor=00f5ff" />
-  <img src="https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=00f5ff" />
-  <img src="https://img.shields.io/badge/CSS3-0d1117?style=for-the-badge&logo=css3&logoColor=00f5ff" />
-  <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=00f5ff" />
-</p>
-
 ---
 
 ### `$ ./analyze --user stupienius`
@@ -61,23 +49,9 @@
 
 <p align="center">
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=stupienius&theme=tokyonight" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=stupienius&theme=tokyonight" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=stupienius&theme=tokyonight" />
+
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=stupienius&theme=tokyonight&hide_border=true&background=0d1117&ring=00f5ff&fire=7f00ff&currStreakLabel=00f5ff&sideLabels=c9d1d9&dates=8b949e" />
-</p>
-
----
-
-### `$ ./trophies --list`
-
-<p align="center">
-  <img src="https://github-trophies.vercel.app/?username=stupienius&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" />
-</p>
-
----
 
 ### `$ ./snake.exe --eat-contributions`
 
